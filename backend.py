@@ -363,7 +363,8 @@ graph.add_conditional_edges(
 )
 
 graph.add_edge("memory_answer_agent", END)
-graph.add_edge("hotel_agent", "itinerary_agent")
+graph.add_edge("hotel_agent", "flight_agent")
+graph.add_edge("flight_agent", "itinerary_agent")
 graph.add_edge("itinerary_agent", "final_agent")
 graph.add_edge("final_agent", END)
 
